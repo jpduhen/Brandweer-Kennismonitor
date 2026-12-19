@@ -1,0 +1,83 @@
+{
+  "id": "thuisaccu",
+  "title": "Thuisaccuveiligheid",
+  "description": "Thuisbatterijen, plug-in systemen, elektrische veiligheid, incidentbestrijding en publieksvoorlichting.",
+  "dossier": {
+    "date": "2026-12-19",
+    "sections": [
+      {
+        "heading": "Actuele stand van kennis",
+        "paragraphs": [
+          "Veiligheid rond thuisbatterijen vraagt aandacht voor productveiligheid én de installatie als systeem. Buitenlandse voorschriften zijn niet automatisch Nederlandse vereisten."
+        ]
+      },
+      {
+        "heading": "Nieuwe inzichten",
+        "paragraphs": [
+          "Australië consulteert over het veilig toelaten van plug-in systemen; Cyprus bespreekt installatievoorwaarden voor thuisaccu’s."
+        ]
+      },
+      {
+        "heading": "Bewijskracht en kennishiaten",
+        "paragraphs": [
+          "De geraadpleegde bronnen zijn beleids- en consultatiedocumenten: ze kwantificeren geen kansen op brand of effectieve bestrijdingsmethoden."
+        ]
+      },
+      {
+        "heading": "Nederlandse brandweer",
+        "paragraphs": [
+          "Volg ontwikkelingen in productnormen en installatievoorschriften; toets voorlichting aan actuele Nederlandse, gezaghebbende bronnen."
+        ]
+      }
+    ]
+  },
+  "history": [],
+  "editions": [
+    {
+      "date": "2026-12-18",
+      "title": "Week 51 – Plug-in systemen en installatiebeleid",
+      "status": "Gereconstrueerde eerste editie; de oorspronkelijke volledige tekst was niet beschikbaar.",
+      "sections": [
+        {
+          "heading": "Australië – nationale consultatie plug-in solar and batteries · 17 december",
+          "paragraphs": [
+            "De overheid inventariseert hoe plug-in zonne- en batterijproducten veilig en legaal kunnen worden gebruikt. De systemen voldoen momenteel niet aan de Australische veiligheidseisen voor aansluiting. De consultatie loopt tot 5 februari 2027.",
+            "Bewijskracht: officiële beleidsinformatie, geen effectstudie of Nederlandse regelgeving. Toepassing: volg de uitwerking van productveiligheid en elektrische installatievoorwaarden; gebruik het als vergelijkingsmateriaal, niet als rechtstreeks Nederlands voorschrift."
+          ],
+          "sources": [
+            {
+              "title": "DCCEEW – Plug-in solar and batteries",
+              "url": "https://www.dcceew.gov.au/energy/renewable/consumer-energy-resources/plug-in-solar-batteries"
+            }
+          ]
+        },
+        {
+          "heading": "Cyprus – ontwerpbesluit brandveiligheid thuisaccu’s · 16 december",
+          "paragraphs": [
+            "Een nieuwsbericht beschrijft een ontwerpregeling met eisen rond opstelling, brandwerende scheiding, ventilatie, detectie en onderhoud.",
+            "Bewijskracht: secundaire verslaggeving over consultatie; definitieve regeling en primaire tekst niet integraal gecontroleerd. Toepassing: vergelijk de thema’s met Nederlandse publieksvoorlichting, maar behandel deze niet als geldende regels."
+          ],
+          "sources": [
+            {
+              "title": "KNEWS – ontwerpregeling",
+              "url": "https://knews.kathimerini.com.cy/en/news/home-battery-installations-face-new-fire-safety-rules-including-in-existing-houses"
+            }
+          ]
+        },
+        {
+          "heading": "Australië – wijziging Cheaper Home Batteries Program · 11 december",
+          "paragraphs": [
+            "De regulator meldt aanpassingen in subsidiëring en voortzetting van toezicht op conforme installaties.",
+            "Bewijskracht: officiële beleidsmededeling; geen inspectiestatistiek of brandrisicoanalyse. Toepassing: aandacht voor kwaliteit van installatie bij snelle marktgroei."
+          ],
+          "sources": [
+            {
+              "title": "Clean Energy Regulator",
+              "url": "https://cer.gov.au/news-and-media/news/2026/december/changes-announced-to-cheaper-home-batteries-program"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

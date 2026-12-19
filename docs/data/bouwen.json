@@ -1,0 +1,64 @@
+{
+  "id": "bouwen",
+  "title": "Brandveilig duurzaam bouwen",
+  "description": "Houtbouw, biobased isolatie, gevelsystemen, branduitbreiding en moderne bouwtechnieken.",
+  "dossier": {
+    "date": "2026-12-19",
+    "sections": [
+      {
+        "heading": "Actuele stand van kennis",
+        "paragraphs": [
+          "Maak onderscheid tussen brandreactie van een materiaal en brandweerstand van de totale constructie. Uitvoeringskwaliteit en de toepassingsvoorwaarden van geteste systemen zijn belangrijk."
+        ]
+      },
+      {
+        "heading": "Nieuwe inzichten",
+        "paragraphs": [
+          "NTA 8230-2 is aangekondigd voor publicatie en richt zich op onderbouwing van brandveiligheid bij biobased bouwen."
+        ]
+      },
+      {
+        "heading": "Bewijskracht en kennishiaten",
+        "paragraphs": [
+          "De definitieve tekst en onderliggende proefresultaten zijn nog niet integraal beoordeeld; gevolgen voor optreden mogen niet uit een materiaalclassificatie alleen worden afgeleid."
+        ]
+      },
+      {
+        "heading": "Nederlandse brandweer",
+        "paragraphs": [
+          "Volg definitieve publicaties en regelgeving; beoordeel brandveiligheid op systeemniveau en onderzoek verborgen branduitbreiding en bereikbaarheid van de vuurhaard."
+        ]
+      }
+    ]
+  },
+  "history": [],
+  "editions": [
+    {
+      "date": "2026-12-18",
+      "title": "Week 51 – Biobased bouwen en bouwregelgeving",
+      "status": "Gereconstrueerde eerste editie; de oorspronkelijke tekst was slechts gedeeltelijk beschikbaar.",
+      "sections": [
+        {
+          "heading": "NTA 8230-2 – brandveilig biobased bouwen · 15 december",
+          "paragraphs": [
+            "Een vakpublicatie meldt dat de normatieve afspraak voor biobased bouwen is aangenomen voor publicatie maar op dat moment nog niet verschenen. De beoogde aanpak helpt onderbouwen hoe constructies met natuurlijke isolatiematerialen brandveilig kunnen worden toegepast.",
+            "Bewijskracht: toelichting door betrokken experts; de definitieve afspraak en proefdata zijn niet integraal beoordeeld. Nederlandse toepassing: volg de officiële publicatie, beoordeel volledige bouwdelen en toepassingsvoorwaarden."
+          ],
+          "sources": [
+            {
+              "title": "PONT Omgeving – NTA 8230-2",
+              "url": "https://omgevingsweb.nl/nieuws/nta-8230-2-afspraken-voor-brandveilig-biobased-bouwen/"
+            }
+          ]
+        },
+        {
+          "heading": "Aandachtspunten voor vervolgonderzoek",
+          "paragraphs": [
+            "De eerdere editie signaleerde ook gevelbeoordeling, voorgenomen wijzigingen van het Bbl en cellulose-isolatie. Deze onderdelen worden pas als inhoudelijke claims opgenomen na verificatie van de primaire publicaties.",
+            "Voor repressie blijven langdurige smeulbrand, verborgen uitbreiding, stabiliteit en herontsteking belangrijke onderzoeksvragen. De huidige editie geeft geen nieuwe onderbouwing voor wijziging van operationele procedures."
+          ]
+        }
+      ]
+    }
+  ]
+}
