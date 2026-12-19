@@ -14,7 +14,8 @@
       {
         "heading": "Nieuwe inzichten",
         "paragraphs": [
-          "Australië consulteert over het veilig toelaten van plug-in systemen; Cyprus bespreekt installatievoorwaarden voor thuisaccu’s."
+          "Australië consulteert over het veilig toelaten van plug-in systemen; Cyprus bespreekt installatievoorwaarden voor thuisaccu’s.",
+          "Geen nieuw primair veiligheidsonderzoek in de korte scan; de bestaande Nederlandse voorlichtingsbronnen blijven leidend."
         ]
       },
       {
@@ -28,11 +29,94 @@
         "paragraphs": [
           "Volg ontwikkelingen in productnormen en installatievoorschriften; toets voorlichting aan actuele Nederlandse, gezaghebbende bronnen."
         ]
+      },
+      {
+        "heading": "Voortschrijdend inzicht",
+        "paragraphs": [
+          "Geen nieuwe bevinding die eerdere conclusies wijzigt."
+        ]
       }
     ]
   },
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-19 (startversie)",
+      "sections": [
+        {
+          "heading": "Actuele stand van kennis",
+          "paragraphs": [
+            "Veiligheid rond thuisbatterijen vraagt aandacht voor productveiligheid én de installatie als systeem. Buitenlandse voorschriften zijn niet automatisch Nederlandse vereisten."
+          ]
+        },
+        {
+          "heading": "Nieuwe inzichten",
+          "paragraphs": [
+            "Australië consulteert over het veilig toelaten van plug-in systemen; Cyprus bespreekt installatievoorwaarden voor thuisaccu’s."
+          ]
+        },
+        {
+          "heading": "Bewijskracht en kennishiaten",
+          "paragraphs": [
+            "De geraadpleegde bronnen zijn beleids- en consultatiedocumenten: ze kwantificeren geen kansen op brand of effectieve bestrijdingsmethoden."
+          ]
+        },
+        {
+          "heading": "Nederlandse brandweer",
+          "paragraphs": [
+            "Volg ontwikkelingen in productnormen en installatievoorschriften; toets voorlichting aan actuele Nederlandse, gezaghebbende bronnen."
+          ]
+        }
+      ]
+    }
+  ],
   "editions": [
+    {
+      "date": "2026-12-19",
+      "title": "Week 51 – Eenmalige testeditie",
+      "status": "Extra editie op zaterdag; de reguliere planning blijft maandag 06.00 uur.",
+      "sections": [
+        {
+          "heading": "Onderzoeksperiode",
+          "paragraphs": [
+            "18–19 december 2026. Eenmalige extra editie op zaterdag. Gezocht naar nieuwe publicaties over plug-in thuisbatterijen, technische veiligheid en incidentbestrijding."
+          ]
+        },
+        {
+          "heading": "Geen nieuwe primaire onderzoeksresultaten aangetroffen",
+          "paragraphs": [
+            "De gerichte zoekactie bij onder meer NIPV, Brandweer Nederland, FSRI, NFPA en toezichthouders leverde geen nieuw, voldoende onderbouwd incidentonderzoek of experiment sinds de vorige editie op. Een bericht van 18 december bespreekt de reeds eerder aangekondigde Nederlandse batterijenstrategie; het voegt geen nieuwe gemeten veiligheidsprestaties of vastgestelde verplichtingen toe. Bewijskracht: secundair bericht, niet zelfstandig geschikt om regelgeving vast te stellen."
+          ],
+          "sources": [
+            {
+              "title": "Thuisbatterijkoopwijzer – Kabinetsprioriteit veilige installatie (18 december 2026)",
+              "url": "https://thuisbatterijkoopwijzer.nl/kennisbank/veilige-installatie-thuisbatterijen-kabinet-prioriteit/"
+            }
+          ]
+        },
+        {
+          "heading": "Bestaande, gezaghebbende referenties",
+          "paragraphs": [
+            "Voor publieksvoorlichting blijft de bestaande Brandweer Nederland-pagina over plug-and-play thuisbatterijen het vertrekpunt. Voor incidentbestrijding biedt het NIPV-scenarioboek een bestaande operationele referentie. Dit zijn geen nieuwe publicaties."
+          ],
+          "sources": [
+            {
+              "title": "Brandweer Nederland – Plug and play thuisbatterij",
+              "url": "https://www.brandweer.nl/onderwerpen/plug-and-play-thuisbatterij/"
+            },
+            {
+              "title": "NIPV – Li-ion thuisbatterij in woning",
+              "url": "https://scenarioboeken.nipv.nl/li-ion-thuisbatterij-in-woning/"
+            }
+          ]
+        },
+        {
+          "heading": "Toepasbaarheid en onzekerheid",
+          "paragraphs": [
+            "Volg de verdere officiële uitwerking van installatieveiligheid en verifieer producten en gebruiksadviezen aan Nederlandse bronnen. De korte scan geeft geen basis voor nieuwe conclusies over LFP, explosierisico, thermal runaway of herontsteking. Geen verandering van operationele aanbevelingen op basis van deze extra editie."
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Week 51 – Plug-in systemen en installatiebeleid",
