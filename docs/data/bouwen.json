@@ -14,7 +14,8 @@
       {
         "heading": "Nieuwe inzichten",
         "paragraphs": [
-          "NTA 8230-2 is aangekondigd voor publicatie en richt zich op onderbouwing van brandveiligheid bij biobased bouwen."
+          "NTA 8230-2 is aangekondigd voor publicatie en richt zich op onderbouwing van brandveiligheid bij biobased bouwen.",
+          "In de korte aanvullende scan geen nieuwe primaire resultaten; gevelbeoordeling op systeemniveau blijft een aandachtspunt."
         ]
       },
       {
@@ -28,11 +29,84 @@
         "paragraphs": [
           "Volg definitieve publicaties en regelgeving; beoordeel brandveiligheid op systeemniveau en onderzoek verborgen branduitbreiding en bereikbaarheid van de vuurhaard."
         ]
+      },
+      {
+        "heading": "Voortschrijdend inzicht",
+        "paragraphs": [
+          "Geen nieuwe bevinding die eerdere conclusies wijzigt."
+        ]
       }
     ]
   },
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-19 (startversie)",
+      "sections": [
+        {
+          "heading": "Actuele stand van kennis",
+          "paragraphs": [
+            "Maak onderscheid tussen brandreactie van een materiaal en brandweerstand van de totale constructie. Uitvoeringskwaliteit en de toepassingsvoorwaarden van geteste systemen zijn belangrijk."
+          ]
+        },
+        {
+          "heading": "Nieuwe inzichten",
+          "paragraphs": [
+            "NTA 8230-2 is aangekondigd voor publicatie en richt zich op onderbouwing van brandveiligheid bij biobased bouwen."
+          ]
+        },
+        {
+          "heading": "Bewijskracht en kennishiaten",
+          "paragraphs": [
+            "De definitieve tekst en onderliggende proefresultaten zijn nog niet integraal beoordeeld; gevolgen voor optreden mogen niet uit een materiaalclassificatie alleen worden afgeleid."
+          ]
+        },
+        {
+          "heading": "Nederlandse brandweer",
+          "paragraphs": [
+            "Volg definitieve publicaties en regelgeving; beoordeel brandveiligheid op systeemniveau en onderzoek verborgen branduitbreiding en bereikbaarheid van de vuurhaard."
+          ]
+        }
+      ]
+    }
+  ],
   "editions": [
+    {
+      "date": "2026-12-19",
+      "title": "Week 51 – Eenmalige testeditie",
+      "status": "Extra editie op zaterdag; de reguliere planning blijft maandag 06.00 uur.",
+      "sections": [
+        {
+          "heading": "Onderzoeksperiode",
+          "paragraphs": [
+            "18–19 december 2026. Eenmalige extra editie op zaterdag om de publicatieketen te testen. Er is gezocht naar publicaties na de editie van 18 december."
+          ]
+        },
+        {
+          "heading": "Geen relevante nieuwe onderzoeksresultaten gevonden",
+          "paragraphs": [
+            "De gerichte zoekactie naar brandveiligheid van CLT, HSB, biobased isolatie en gevelsystemen bij NIPV, NFPA, FSRI, RISE, BRE en vakpublicaties leverde geen verifieerbare nieuwe publicatie sinds de vorige editie op die nieuwe repressieve conclusies rechtvaardigt. De zoekperiode is uitzonderlijk kort; niet-geïndexeerde publicaties kunnen ontbreken."
+          ]
+        },
+        {
+          "heading": "Voortschrijdend inzicht – gevelbeoordeling",
+          "paragraphs": [
+            "Een nog niet in de website-editie uitgewerkt signaal van 17 december is de vakpublicatie over voorgenomen Bbl-wijzigingen en alternatieve beoordeling via middelgrote of grote gevelproeven. Dit is geen nieuwe publicatie na de vorige editie. Bewijskracht: vaknieuws over beleid; de definitieve inwerkingtreding en toepassingsvoorwaarden zijn niet in deze test integraal geverifieerd. Geen nieuwe wettelijke verplichting uit dit bericht afleiden. Praktijk: beoordeel de constructie en detaillering als systeem en volg formele publicatie."
+          ],
+          "sources": [
+            {
+              "title": "PONT Omgeving – Update wijziging Bbl vanaf 1 januari 2027 (17 december 2026)",
+              "url": "https://omgevingsweb.nl/nieuws/update-wijziging-bbl-vanaf-1-januari-2027/"
+            }
+          ]
+        },
+        {
+          "heading": "Nederlandse toepasbaarheid",
+          "paragraphs": [
+            "Geen aanleiding om inzetprocedures op grond van deze korte scan te wijzigen. Houd verborgen uitbreiding, stabiliteit, de toepassingsvoorwaarden van geteste bouwdelen en herontsteking als onderzoeksvragen vast."
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Week 51 – Biobased bouwen en bouwregelgeving",
