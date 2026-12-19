@@ -14,7 +14,8 @@
       {
         "heading": "Nieuwe inzichten",
         "paragraphs": [
-          "CTIF bundelt Europese praktijkervaringen; Australië vergelijkt planningsprocessen; de VS zet in op geïntegreerde technologie en systeemgericht incidentleren."
+          "CTIF bundelt Europese praktijkervaringen; Australië vergelijkt planningsprocessen; de VS zet in op geïntegreerde technologie en systeemgericht incidentleren.",
+          "FAO benadrukt het expliciet organiseren van verantwoordelijkheden en samenwerking bij geïntegreerd natuurbrandbeheer."
         ]
       },
       {
@@ -28,11 +29,86 @@
         "paragraphs": [
           "Onderzoek in oefeningen hoe commandanten onzekerheid delen, effecten evalueren en inzetdoelen bijstellen. Toets digitale hulpmiddelen op besliskwaliteit, niet alleen op hoeveelheid informatie."
         ]
+      },
+      {
+        "heading": "Voortschrijdend inzicht",
+        "paragraphs": [
+          "Verbind de informatieketen met afspraken tussen organisaties; governance is een aanvullende ontwikkelrichting, niet een bewezen effectmaat."
+        ]
       }
     ]
   },
-  "history": [],
+  "history": [
+    {
+      "date": "2026-12-19 (startversie)",
+      "sections": [
+        {
+          "heading": "Actuele stand van kennis",
+          "paragraphs": [
+            "Internationale publicaties leggen de nadruk op interoperabiliteit, gedeelde informatie, professionele samenwerking en systeemgericht leren. Gedeelde data zijn een voorwaarde, maar niet hetzelfde als gedeeld begrip."
+          ]
+        },
+        {
+          "heading": "Nieuwe inzichten",
+          "paragraphs": [
+            "CTIF bundelt Europese praktijkervaringen; Australië vergelijkt planningsprocessen; de VS zet in op geïntegreerde technologie en systeemgericht incidentleren."
+          ]
+        },
+        {
+          "heading": "Bewijskracht en kennishiaten",
+          "paragraphs": [
+            "De vooral kwalitatieve en beleidsgerichte bronnen geven ontwikkelrichtingen, maar bewijzen niet welke Nederlandse commandostructuur het beste presteert."
+          ]
+        },
+        {
+          "heading": "Nederlandse brandweer",
+          "paragraphs": [
+            "Onderzoek in oefeningen hoe commandanten onzekerheid delen, effecten evalueren en inzetdoelen bijstellen. Toets digitale hulpmiddelen op besliskwaliteit, niet alleen op hoeveelheid informatie."
+          ]
+        }
+      ]
+    }
+  ],
   "editions": [
+    {
+      "date": "2026-12-19",
+      "title": "Week 51 – Eenmalige testeditie",
+      "status": "Extra editie op zaterdag; de reguliere planning blijft maandag 06.00 uur.",
+      "sections": [
+        {
+          "heading": "Onderzoeksperiode",
+          "paragraphs": [
+            "18–19 december 2026. Eenmalige extra editie op zaterdag om de publicatieketen te testen. Gericht gezocht naar nieuwe internationale publicaties over natuurbranden, informatievoorziening, afstemming en besluitvorming."
+          ]
+        },
+        {
+          "heading": "FAO Fire Hub – versterking governance voor geïntegreerd natuurbrandbeheer",
+          "paragraphs": [
+            "18 december 2026, internationaal. FAO bericht over een webinar van 16 december waarin een nieuwe gids voor governance-assessment bij geïntegreerd natuurbrandbeheer is gepresenteerd. De publicatie beschrijft het belang van duidelijk afgebakende verantwoordelijkheden, institutionele samenwerking en afstemming over sectoren heen. Dit betreft een praktische bestuurlijke ontwikkelrichting, geen evaluatie van prestaties tijdens een specifieke inzet.",
+            "Bewijskracht: verslag van een deskundigenbijeenkomst en introductie van een hulpmiddel. Geen gecontroleerde effectmeting, en geen bewijs dat een specifieke organisatiestructuur tot betere incidentuitkomsten leidt.",
+            "Nederlandse toepasbaarheid: gebruik de governance-vraagstukken bij de evaluatie van samenwerking tussen hulpdiensten, terreinbeheerders en andere betrokken organisaties. Onderzoek expliciet wie verantwoordelijk is voor informatievalidatie, prioritering van doelen en het tijdig herijken van de strategie. Dit is een interpretatie en geen formeel voorschrift."
+          ],
+          "sources": [
+            {
+              "title": "FAO – Strengthening governance to turn integrated fire management commitments into action",
+              "url": "https://www.fao.org/partnerships/fire-hub/news-and-events/newsroom/detail/strengthening-governance-to-turn-integrated-fire-management-commitments-into-action/en"
+            }
+          ]
+        },
+        {
+          "heading": "Overige bronnenscan",
+          "paragraphs": [
+            "Bij de gerichte zoekactie naar NIOSH, USFA, NWCG, AFAC, AIDR, NFCC en JESIP werden geen andere voldoende verifieerbare nieuwe publicaties na de vorige editie gevonden. De beperkte onderzoeksperiode en indexeringsvertraging maken de scan niet uitputtend."
+          ]
+        },
+        {
+          "heading": "Praktische lessen",
+          "paragraphs": [
+            "Toets in oefeningen of bestaande afspraken tussen organisaties ook standhouden bij veranderende omstandigheden; maak vooraf duidelijk wie informatie valideert en wie verantwoordelijk is voor afstemming en besluitvorming. Geen bewijs voor wijziging van de bestaande commandostructuur."
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "Week 51 – Internationale lessen",
