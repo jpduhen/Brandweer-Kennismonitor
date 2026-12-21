@@ -3,42 +3,104 @@
   "title": "Thuisaccuveiligheid",
   "description": "Thuisbatterijen, plug-in systemen, elektrische veiligheid, incidentbestrijding en publieksvoorlichting.",
   "dossier": {
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "sections": [
       {
         "heading": "Actuele stand van kennis",
         "paragraphs": [
-          "Veiligheid rond thuisbatterijen vraagt aandacht voor productveiligheid én de installatie als systeem. Buitenlandse voorschriften zijn niet automatisch Nederlandse vereisten."
+          "Thuisaccuveiligheid betreft cellen, vermogenselektronica en de gebouwgebonden installatie als systeem. Thermal runaway, gasvorming en elektrische veiligheid vragen afzonderlijke aandacht. Buitenlandse voorschriften zijn niet automatisch Nederlandse vereisten."
         ]
       },
       {
         "heading": "Nieuwe inzichten",
         "paragraphs": [
-          "Australië consulteert over het veilig toelaten van plug-in systemen; Cyprus bespreekt installatievoorwaarden voor thuisaccu’s.",
-          "Geen nieuw primair veiligheidsonderzoek in de korte scan; de bestaande Nederlandse voorlichtingsbronnen blijven leidend."
+          "Australische en Cypriotische ontwikkelingen rond installatievoorwaarden blijven in beeld uit de vorige editie. Op 20 december was de start van een aangekondigde Sunpura-herstelactie voorzien; uitvoering nog niet bevestigd. De review van 20 december over grotere EOS bevestigt bekende beperkingen van vlamonderdrukking als indicator van interne stabilisatie."
+        ],
+        "sources": [
+          {
+            "title": "Consumentenbond – Veiligheidswaarschuwing Sunpura S2400-thuisbatterij (2 december 2026)",
+            "url": "https://www.consumentenbond.nl/uitgelicht/productveiligheid/waarschuwing-veiligheid-sunpura-s2400-thuisbatterij",
+            "note": "Aangekondigde start 20 december; geen bevestiging feitelijke uitvoering."
+          },
+          {
+            "title": "Sunpura – S2400 balkon-energiecentrale met opslag",
+            "url": "https://sunpuraenergy.com/nl/product/sunpura-s2400-balcony-power-plant-with-system/",
+            "note": "Fabrikantgegevens, geen onafhankelijk veiligheidsbewijs."
+          },
+          {
+            "title": "Energies 19(24), 6261 (20 december 2026)",
+            "url": "https://www.mdpi.com/1996-1073/19/24/6261",
+            "note": "Narratieve review; indirecte relevantie."
+          }
         ]
       },
       {
         "heading": "Bewijskracht en kennishiaten",
         "paragraphs": [
-          "De geraadpleegde bronnen zijn beleids- en consultatiedocumenten: ze kwantificeren geen kansen op brand of effectieve bestrijdingsmethoden."
+          "Productveiligheidswaarschuwing documenteert een risico, geen incidentfrequentie. Narratieve review is indirect bewijs. Geen nieuwe thuisaccugerichte experimenten of incidentanalyses gevonden; frequenties per faalmechanisme, LFP/NMC-vergelijking, herontsteking en bluseffectiviteit blijven kennishiaten."
         ]
       },
       {
-        "heading": "Nederlandse brandweer",
+        "heading": "Nederlandse toepasbaarheid",
         "paragraphs": [
-          "Volg ontwikkelingen in productnormen en installatievoorschriften; toets voorlichting aan actuele Nederlandse, gezaghebbende bronnen."
+          "Toets voorlichting aan bestaande Nederlandse bronnen en volg productveiligheid en installatienormen. Registreer zo mogelijk onderscheid tussen celdefect en elektrische oorsprong. Geen aanleiding voor wijziging van inzetprocedures."
+        ],
+        "sources": [
+          {
+            "title": "Brandweer Nederland – veilige plug-and-play thuisbatterij (bestaande voorlichting)",
+            "url": "https://www.brandweer.nl/onderwerpen/plug-and-play-thuisbatterij/"
+          },
+          {
+            "title": "NIPV – Li-ion thuisbatterij in woning (bestaande scenariokaart)",
+            "url": "https://scenarioboeken.nipv.nl/li-ion-thuisbatterij-in-woning/"
+          }
         ]
       },
       {
         "heading": "Voortschrijdend inzicht",
         "paragraphs": [
-          "Geen nieuwe bevinding die eerdere conclusies wijzigt."
+          "De waarschuwing over een LFP-stekkerbatterij maakt het belang van niet-elektrochemische faalmechanismen concreet. Zij toont geen thermal runaway aan. De review verandert eerdere conclusies over huishoudelijke systemen niet."
         ]
       }
     ]
   },
   "history": [
+    {
+      "date": "2026-12-19",
+      "sections": [
+        {
+          "heading": "Actuele stand van kennis",
+          "paragraphs": [
+            "Veiligheid rond thuisbatterijen vraagt aandacht voor productveiligheid én de installatie als systeem. Buitenlandse voorschriften zijn niet automatisch Nederlandse vereisten."
+          ]
+        },
+        {
+          "heading": "Nieuwe inzichten",
+          "paragraphs": [
+            "Australië consulteert over het veilig toelaten van plug-in systemen; Cyprus bespreekt installatievoorwaarden voor thuisaccu’s.",
+            "Geen nieuw primair veiligheidsonderzoek in de korte scan; de bestaande Nederlandse voorlichtingsbronnen blijven leidend."
+          ]
+        },
+        {
+          "heading": "Bewijskracht en kennishiaten",
+          "paragraphs": [
+            "De geraadpleegde bronnen zijn beleids- en consultatiedocumenten: ze kwantificeren geen kansen op brand of effectieve bestrijdingsmethoden."
+          ]
+        },
+        {
+          "heading": "Nederlandse brandweer",
+          "paragraphs": [
+            "Volg ontwikkelingen in productnormen en installatievoorschriften; toets voorlichting aan actuele Nederlandse, gezaghebbende bronnen."
+          ]
+        },
+        {
+          "heading": "Voortschrijdend inzicht",
+          "paragraphs": [
+            "Geen nieuwe bevinding die eerdere conclusies wijzigt."
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19 (startversie)",
       "sections": [
@@ -70,6 +132,78 @@
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-21",
+      "title": "Week 52 – Thuisaccuveiligheid: connectoren en herstelactie",
+      "status": "Beperkte nieuwe ontwikkelingen",
+      "sections": [
+        {
+          "heading": "Onderzoeksperiode en kernboodschap",
+          "paragraphs": [
+            "19–21 december 2026, tot de ochtend van 21 december; aansluiting op de extra editie van 19 december. Week 52. Geen nieuwe rechtstreeks op thuisaccu’s gerichte primaire brandproeven, officiële incidentanalyses of nieuwe Nederlandse veiligheidsrichtlijnen aangetroffen. Wel een tijdgebonden productveiligheidssignalering voor een stekkerbatterij en een nieuwe wetenschappelijke review over grotere EOS met beperkte overdraagbaarheid naar woningen."
+          ]
+        },
+        {
+          "heading": "Productveiligheid: Sunpura S2400 – geplande start herstelactie",
+          "paragraphs": [
+            "De Consumentenbond publiceerde op 2 december 2026 een waarschuwing over onvoldoende contact tussen connectoren, met mogelijke oververhitting en smelten. Volgens die publicatie verwacht Sunpura vanaf 20 december de omvormers kosteloos te vervangen, over circa drie tot vijf maanden. De daadwerkelijke start is op 21 december niet onafhankelijk bevestigd; dit is een eerder aangekondigde mijlpaal, geen nieuwe terugroepactie. De fabrikant vermeldt LFP-chemie voor het S2400-systeem.",
+            "Bewijskracht: middel voor de gedocumenteerde waarschuwing en aangekondigde herstelmaatregel; beperkt voor frequentie, precieze grondoorzaak en effectiviteit van het herstel. Geen onafhankelijk technisch incidentrapport of verificatie van de uitvoering gevonden. De LFP-chemie sluit elektrische faalmechanismen buiten de cel niet uit; uit deze waarschuwing kan geen thermal runaway worden afgeleid.",
+            "Publieksvoorlichting: controleer bij leverancier/fabrikant of het serienummer onder de actie valt. De Consumentenbond adviseert uit voorzorg uitschakelen en veilig loskoppelen tot vervanging; bij brandlucht, verkleuring of vervorming de connector niet aanraken of zelf repareren. Bij rook of brand: verlaat de woning en bel 112. Repressie: beschouw ook connectoren en omvormer als mogelijke oorsprong van een incident; stel de daadwerkelijke oorzaak niet vast op basis van alleen het merk of de plaats van schade."
+          ],
+          "sources": [
+            {
+              "title": "Consumentenbond – Veiligheidswaarschuwing Sunpura S2400-thuisbatterij (2 december 2026)",
+              "url": "https://www.consumentenbond.nl/uitgelicht/productveiligheid/waarschuwing-veiligheid-sunpura-s2400-thuisbatterij",
+              "note": "Aangekondigde start 20 december; geen bevestiging feitelijke uitvoering."
+            },
+            {
+              "title": "Sunpura – S2400 balkon-energiecentrale met opslag",
+              "url": "https://sunpuraenergy.com/nl/product/sunpura-s2400-balcony-power-plant-with-system/",
+              "note": "Fabrikantgegevens, geen onafhankelijk veiligheidsbewijs."
+            }
+          ]
+        },
+        {
+          "heading": "Wetenschappelijke signalering: EOS-branden nabij hoogspanningslijnen",
+          "paragraphs": [
+            "Review on the Impact of Battery Energy Storage System Fire on Overhead Power Line Faults, Energies, 20 december 2026. De narratieve literatuurreview combineert bestaande studies en historische incidenten. In de besproken configuraties beperkten sprinklers brandgevolgen, maar stopten zij interne thermal runaway niet. De auteurs vonden geen gedocumenteerde directe beschadiging van bovengrondse hoogspanningslijnen door EOS-branden in de onderzochte incidenten; risico’s voor andere elektrische infrastructuur en hulpverleners blijven relevant.",
+            "Bewijskracht: beperkt tot middel voor de kwalitatieve synthese; geen nieuw experiment, geen systematische effectschatting. Onderzoek naar vegetatiebranden en grotere EOS is niet rechtstreeks vertaalbaar naar woningen. Geen nieuwe informatie over brandfrequentie, veilige afstanden of bluseffectiviteit van plug-in thuisaccu’s.",
+            "Nederlandse toepasbaarheid: vooral relevant voor grotere EOS nabij elektrische infrastructuur. Voor woningen ondersteunt het uitsluitend het bestaande onderscheid tussen vlamonderdrukking, interne thermische stabilisatie en elektrische veiligheid; geen wijziging van inzetprocedures of publieksadviezen op grond van deze review."
+          ],
+          "sources": [
+            {
+              "title": "Energies 19(24), 6261 (20 december 2026)",
+              "url": "https://www.mdpi.com/1996-1073/19/24/6261",
+              "note": "Narratieve review; indirecte relevantie."
+            }
+          ]
+        },
+        {
+          "heading": "Negatieve bevindingen en zoekverantwoording",
+          "paragraphs": [
+            "Geen nieuwe voldoende onderbouwde woningincidentanalyses, thuisaccugerichte proeven naar gasvorming, explosiegevaar, herontsteking of vergelijking LFP/NMC, of nieuwe Nederlandse installatie- en opstelregels gevonden. Evenmin een nieuwe officiële productterugroepactie in het korte tijdvenster aangetroffen. De Sunpura-waarschuwing is ouder en wordt opgenomen vanwege de aangekondigde startdatum van herstel.",
+            "Zoekscope: internationale webzoekopdrachten in Nederlands, Engels, Duits en Frans naar thuisaccu’s, plug-in systemen, incidenten, recalls en brandonderzoek; gerichte zoekopdrachten naar NIPV, Brandweer Nederland, UL FSRI, NFPA, CPSC, Europese Safety Gate en Australische productveiligheid. Zoekresultaten van NIPV en Brandweer Nederland leverden bestaande referenties op; voor overige instanties geen passende nieuwe publicaties in de resultaten. Geen uitputtende rechtstreekse raadpleging van alle registers of betaalde databanken; recente weekendpublicaties kunnen nog ontbreken. Afwezigheid van gevonden bronnen is geen bewijs dat zich geen incidenten voordeden."
+          ]
+        },
+        {
+          "heading": "Vakbekwaamheid, communicatie en Nederlandse toepasbaarheid",
+          "paragraphs": [
+            "Aandachtspunt voor lesstof en incidentregistratie: onderscheid elektrische defecten in connectoren, omvormer en huisinstallatie van interne celdefecten en secundaire betrokkenheid van de batterij. De nieuwe review is geen reden om buitenlandse aanbevelingen als Nederlandse voorschriften te behandelen.",
+            "Houd bij communicatie de bestaande Brandweer Nederland-adviezen aan: geschikte opstelplaats buiten de vluchtroute, passende aansluiting en rookdetectie; schakel bij twijfel een vakbekwaam installateur in. Gebruik voor incidentbestrijding de bestaande NIPV-scenariokaart als referentie. Geen nieuwe generieke publieksadviezen of operationele procedures voorgesteld."
+          ],
+          "sources": [
+            {
+              "title": "Brandweer Nederland – veilige plug-and-play thuisbatterij (bestaande voorlichting)",
+              "url": "https://www.brandweer.nl/onderwerpen/plug-and-play-thuisbatterij/"
+            },
+            {
+              "title": "NIPV – Li-ion thuisbatterij in woning (bestaande scenariokaart)",
+              "url": "https://scenarioboeken.nipv.nl/li-ion-thuisbatterij-in-woning/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "Week 51 – Eenmalige testeditie",
