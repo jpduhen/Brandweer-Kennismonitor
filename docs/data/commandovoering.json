@@ -3,7 +3,7 @@
   "title": "Operationele commandovoering",
   "description": "Natuurbranden, informatievoorziening, multidisciplinaire samenwerking en dynamische besluitvorming.",
   "dossier": {
-    "date": "2026-12-19",
+    "date": "2026-12-21",
     "sections": [
       {
         "heading": "Actuele stand van kennis",
@@ -15,25 +15,29 @@
         "heading": "Nieuwe inzichten",
         "paragraphs": [
           "CTIF bundelt Europese praktijkervaringen; Australië vergelijkt planningsprocessen; de VS zet in op geïntegreerde technologie en systeemgericht incidentleren.",
-          "FAO benadrukt het expliciet organiseren van verantwoordelijkheden en samenwerking bij geïntegreerd natuurbrandbeheer."
+          "FAO benadrukt het expliciet organiseren van verantwoordelijkheden en samenwerking bij geïntegreerd natuurbrandbeheer.",
+          "Een Pools literatuuroverzicht verbindt brandrisico’s bij energieopslag met netbeheer en continuïteit van operationele informatie. Een Australisch situatiebericht illustreert de overgang naar beheersing bij veranderende weersomstandigheden."
         ]
       },
       {
         "heading": "Bewijskracht en kennishiaten",
         "paragraphs": [
-          "De vooral kwalitatieve en beleidsgerichte bronnen geven ontwikkelrichtingen, maar bewijzen niet welke Nederlandse commandostructuur het beste presteert."
+          "De vooral kwalitatieve en beleidsgerichte bronnen geven ontwikkelrichtingen, maar bewijzen niet welke Nederlandse commandostructuur het beste presteert.",
+          "Geen nieuwe effectmeting van commandostructuren; onderzoek naar de gevolgen van uitvallende informatievoorziening blijft nodig."
         ]
       },
       {
         "heading": "Nederlandse brandweer",
         "paragraphs": [
-          "Onderzoek in oefeningen hoe commandanten onzekerheid delen, effecten evalueren en inzetdoelen bijstellen. Toets digitale hulpmiddelen op besliskwaliteit, niet alleen op hoeveelheid informatie."
+          "Onderzoek in oefeningen hoe commandanten onzekerheid delen, effecten evalueren en inzetdoelen bijstellen. Toets digitale hulpmiddelen op besliskwaliteit, niet alleen op hoeveelheid informatie.",
+          "Oefen informatieverlies, technische besluitrechten en verificatie door ketenpartners."
         ]
       },
       {
         "heading": "Voortschrijdend inzicht",
         "paragraphs": [
-          "Verbind de informatieketen met afspraken tussen organisaties; governance is een aanvullende ontwikkelrichting, niet een bewezen effectmaat."
+          "Verbind de informatieketen met afspraken tussen organisaties; governance is een aanvullende ontwikkelrichting, niet een bewezen effectmaat.",
+          "Een gedeeld beeld vereist ook inzicht in technische afhankelijkheden van de informatieketen."
         ]
       }
     ]
@@ -67,9 +71,114 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "sections": [
+        {
+          "heading": "Actuele stand van kennis",
+          "paragraphs": [
+            "Internationale publicaties leggen de nadruk op interoperabiliteit, gedeelde informatie, professionele samenwerking en systeemgericht leren. Gedeelde data zijn een voorwaarde, maar niet hetzelfde als gedeeld begrip."
+          ]
+        },
+        {
+          "heading": "Nieuwe inzichten",
+          "paragraphs": [
+            "CTIF bundelt Europese praktijkervaringen; Australië vergelijkt planningsprocessen; de VS zet in op geïntegreerde technologie en systeemgericht incidentleren.",
+            "FAO benadrukt het expliciet organiseren van verantwoordelijkheden en samenwerking bij geïntegreerd natuurbrandbeheer."
+          ]
+        },
+        {
+          "heading": "Bewijskracht en kennishiaten",
+          "paragraphs": [
+            "De vooral kwalitatieve en beleidsgerichte bronnen geven ontwikkelrichtingen, maar bewijzen niet welke Nederlandse commandostructuur het beste presteert."
+          ]
+        },
+        {
+          "heading": "Nederlandse brandweer",
+          "paragraphs": [
+            "Onderzoek in oefeningen hoe commandanten onzekerheid delen, effecten evalueren en inzetdoelen bijstellen. Toets digitale hulpmiddelen op besliskwaliteit, niet alleen op hoeveelheid informatie."
+          ]
+        },
+        {
+          "heading": "Voortschrijdend inzicht",
+          "paragraphs": [
+            "Verbind de informatieketen met afspraken tussen organisaties; governance is een aanvullende ontwikkelrichting, niet een bewezen effectmaat."
+          ]
+        }
+      ]
     }
   ],
   "editions": [
+    {
+      "date": "2026-12-21",
+      "title": "Week 52 – Commandovoering bij gekoppelde risico’s",
+      "sections": [
+        {
+          "heading": "Onderzoeksperiode en hoofdbevinding",
+          "paragraphs": [
+            "19–21 december 2026, met 19 december als overlapdag vanwege de extra editie op zaterdag. Eerder besproken bronnen zijn niet herhaald. Eén nieuw wetenschappelijk overzichtsartikel over commandovoering bij gecombineerde brand- en elektriciteitsrisico’s is geselecteerd. Daarnaast is één actueel Australisch praktijkbericht opgenomen als illustratie, niet als formele incidentevaluatie. Geen nieuwe voldoende verifieerbare formele evaluatie van grootschalige natuurbranden of effectstudie naar commandostructuren gevonden."
+          ]
+        },
+        {
+          "heading": "1. Review on the Impact of Battery Energy Storage System Fire on Overhead Power Line Faults — 20 december 2026, Polen",
+          "paragraphs": [
+            "Fire University (Akademia Pożarnicza), Warschau; Energies 19(24), 6261. Het artikel verbindt literatuur over grootschalige batterijopslag (BESS) en vegetatiebranden nabij hoogspanningslijnen met incidentrapporten en de veiligheid van hulpverleners.",
+            "Bevindingen: de auteurs benadrukken gezamenlijke risicobeoordeling door brandweer en netbeheerder. Bij het Elkhorn-incident in 2022 verdween na afschakeling ook camerabeeld dat de incidentcommandant gebruikte. In de onderzochte incidenten vonden de auteurs geen gedocumenteerde directe beschadiging van bovengrondse lijnen door een BESS-brand; dat sluit het risico niet uit. De status van de netaansluiting en de resterende energie in het batterijsysteem moeten afzonderlijk worden beoordeeld.",
+            "Bewijskracht: narratief literatuuroverzicht met kwalitatieve synthese en incidentcasuïstiek; geen systematische effectmeting, geen gevalideerde universele veiligheidsafstanden en geen rechtstreeks bewijs dat een bepaalde commandostructuur beter presteert. De overdraagbaarheid van vegetatiebrandonderzoek naar BESS-brand is beperkt.",
+            "Nederlandse toepassing (interpretatie): laat HOVD en CoPI in scenario’s met vitale infrastructuur expliciet vastleggen wie technische informatie bevestigt, wie over netafschakeling beslist en welke informatievoorziening afhankelijk is van dezelfde stroomvoorziening. Maak verlies van telemetrie een oefeninject. Behandel dit als onderzoeks- en oefeninput, niet als nieuw Nederlands inzetvoorschrift."
+          ],
+          "sources": [
+            {
+              "title": "Energies — volledige publicatie",
+              "url": "https://www.mdpi.com/1996-1073/19/24/6261",
+              "note": "DOI 10.3390/en19246261; met name hoofdstukken 2, 5 en 6."
+            }
+          ]
+        },
+        {
+          "heading": "2. Praktijksignaal: Cape Jervis Incident Update — 19 december 2026, Australië",
+          "paragraphs": [
+            "South Australian Country Fire Service (via ABC Emergency). De inzet begon op 18 december. De geactualiseerde melding van 19 december beschrijft circa 80 brandweervrijwilligers op 24 voertuigen, met luchtsteun en ondersteuning door politie, natuurbeheer en agrarische brandeenheden. Nadat verdere uitbreiding was gestopt, werd het werk voortgezet ter voorbereiding op verslechterende brandweersomstandigheden.",
+            "Bewijskracht: officiële operationele situatie-informatie, geen onafhankelijke evaluatie. De melding biedt geen inzage in interne besluitvorming of een vergelijking van effectiviteit van commandostructuren. Deze melding is een aanvullende casus op de overlapdag, niet aantoonbaar later dan de zaterdagupdate.",
+            "Nederlandse toepassing (interpretatie): gebruik als oefenvraag hoe HOVD, pelotons- en taakcommandanten de overgang van uitbreiding stoppen naar beheersing en overdracht organiseren. Leg de prognose, resterende risico’s, verantwoordelijkheden van terreinbeheerders en herbeoordelingsmomenten in het gedeelde beeld vast."
+          ],
+          "sources": [
+            {
+              "title": "CFS / ABC Emergency — Cape Jervis: Incident Update",
+              "url": "https://www.abc.net.au/emergency/warning/sa/AUREMER-da3eecc819bd135c68cc83b0b72e94d8",
+              "note": "Historisch situatiebericht; niet gebruiken als actuele waarschuwing."
+            }
+          ]
+        },
+        {
+          "heading": "3. Overige bronnenscan en beperkingen",
+          "paragraphs": [
+            "Gericht gezocht op internationale incidentevaluaties, common operating picture, interoperabiliteit, natuurbrandcommandovoering en besluitvorming onder onzekerheid, onder meer bij NIOSH, USFA, NWCG, AFAC, AIDR, NFCC, JESIP, Wildland Fire Lessons Learned Center en wetenschappelijke uitgevers. Geen andere nieuwe publicaties met voldoende verifieerbare publicatiedatum en inhoudelijke aansluiting gevonden in het korte interval. Dat is geen bewijs dat er wereldwijd geen nieuwe onderzoeken bestaan; weekendpublicaties en indexeringsvertraging beperken de dekking."
+          ],
+          "sources": [
+            {
+              "title": "Wildland Fire Lessons Learned Center — overzicht incidentreviews",
+              "url": "https://lessons.wildfire.gov/",
+              "note": "Incidentdatum is niet noodzakelijk de publicatiedatum."
+            },
+            {
+              "title": "JESIP — Joint Doctrine (bestaande referentie, niet als nieuwe publicatie geteld)",
+              "url": "https://www.jesip.org.uk/doctrine/",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "heading": "4. Praktische lessen voor doctrine, vakbekwaamheid en samenwerking",
+          "paragraphs": [
+            "Doctrine: geen aanleiding voor een directe wijziging van de bestaande commandostructuur. Verken wel of technische bevoegdheden en operationele besluitrechten voldoende duidelijk zijn bij gecombineerde infrastructuurrisico’s.",
+            "Vakbekwaamheid: oefen met wegvallende datastromen, tegenstrijdige meldingen en een wijzigende weersverwachting. Beoordeel of commandanten onzekerheid expliciet maken, hun besluiten herijken en verificatie organiseren.",
+            "Operationele samenwerking: onderzoek of informatie over technische systeemstatus, inzetdoel, prognose en afgesproken vervolgmomenten daadwerkelijk bij HOVD, CoPI, pelotons- en taakcommandanten en ketenpartners terechtkomt. Meet niet alleen snelheid van informatieoverdracht, maar ook correct gedeeld begrip en de onderbouwing van besluitvorming."
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "Week 51 – Eenmalige testeditie",
